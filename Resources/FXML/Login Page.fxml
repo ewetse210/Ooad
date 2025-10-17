@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: blue;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label fx:id="loginlabel" layoutX="231.0" layoutY="41.0" text="Login Page">
+         <font>
+            <Font name="Calibri Bold Italic" size="42.0" />
+         </font>
+      </Label>
+      <Label fx:id="usernamelabel" layoutX="77.0" layoutY="102.0" text="Username">
+         <font>
+            <Font name="Calibri" size="19.0" />
+         </font>
+      </Label>
+      <Label fx:id="passwordlabel" layoutX="84.0" layoutY="169.0" text="Password">
+         <font>
+            <Font name="Calibri" size="19.0" />
+         </font>
+      </Label>
+      <TextField fx:id="usernamefield" layoutX="194.0" layoutY="101.0" />
+      <TextField fx:id="passwordfield" layoutX="194.0" layoutY="168.0" />
+   </children>
+</AnchorPane>
